@@ -1,4 +1,4 @@
-# concept-before-code
+# vibe-concept-teaching
 
 面向不懂代码、也不熟悉目标应用领域的普通用户：在让 AI 动手写应用之前，先用最短时间看懂这类应用**真正决定成败的隐形核心、高维概念与业务主流程**，以产品经理视角完成关键拍板，并沉淀一份零废话、可直接整份发给开发 AI 的纯净**「AI 开发沟通单」**。
 
@@ -29,15 +29,15 @@
 
 直接把下面这句话发给你的 Agent：
 
-> 请帮我安装这个 Skill：`https://github.com/yycy134679/concept-before-code`
+> 请帮我安装这个 Skill：`https://github.com/yycy134679/vibe-concept-teaching`
 
 ### 2. 使用命令安装
 
 ```bash
-npx skills add yycy134679/concept-before-code
+npx skills add yycy134679/vibe-concept-teaching
 ```
 
-> 注：`npx` 仅用于通过命令行下载安装（需要本机有 Node.js），不是本 Skill 的运行依赖。若不便使用命令行，也可以直接克隆或下载本仓库，将整个 `concept-before-code/` 目录复制到你的 Agent 本地 Skills 目录后重启/新开会话。
+> 注：`npx` 仅用于通过命令行下载安装（需要本机有 Node.js），不是本 Skill 的运行依赖。若不便使用命令行，也可以直接克隆或下载本仓库，将整个 `vibe-concept-teaching/` 目录复制到你的 Agent 本地 Skills 目录后重启/新开会话。
 
 ## 配置与密钥
 

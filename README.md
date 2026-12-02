@@ -1,25 +1,28 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="vibe-concept-teaching：先搞懂概念，再让 AI 动手——对话内速成拍板，落盘一份纯净的 AI 开发沟通单">
+</p>
 
-# vibe-concept-teaching
+<p align="center">
+  <a href="SKILL.md"><img src="https://img.shields.io/badge/version-0.2.0-blue.svg" alt="版本 0.2.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT 许可证"></a>
+  <img src="https://img.shields.io/badge/dependencies-none-brightgreen.svg" alt="零依赖">
+</p>
 
-**在让 AI 动手写代码前，帮零基础用户速成品类高维概念与业务主流程，拍板后交付纯净「AI 开发沟通单」**
+## 先看证据
 
-[![Version](https://img.shields.io/badge/version-0.2.0-blue.svg)](SKILL.md)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](#配置与数据边界)
+在 5 个真实口语场景的隔离对照评估中（`gemini-4-hydrogen-high`），v0.2.0 的通过率为 **100.0%**，上一版 v0.1.0 为 62.7%，越界拦截零回归。评估集在 `evals/evals.json`，可复现。
 
-[核心价值](#为什么需要它) · [工作流](#它怎么工作) · [快速安装](#安装) · [使用示例](#使用示例) · [适用边界](#适用边界) · [兼容性与验证](#兼容性与验证)
+## 这是什么
 
-</div>
+`vibe-concept-teaching` 是一个纯指令型 Agent Skill，写给不懂代码、也不熟悉目标应用领域的普通需求方。
 
----
+它不教写代码，也不替你选框架。它只做一件事：**在 AI 动手写代码之前，用对话帮你速成该品类真正决定成败的高维概念和业务主流程，拍板后交付一份零废话的「AI 开发沟通单」，你可以直接整份发给开发 AI。**
 
-> [!NOTE]
-> 这是一个面向非技术背景需求方的纯指令型 Agent Skill。它不教你写代码，也不替你选框架，而是把开发前的沟通收束成**“对话内速成拍板 → 落盘纯净沟通单”**两步，帮你避开“外壳好看但核心不好用”的演示玩具。
+整个过程就两步：对话内速成拍板 → 落盘纯净沟通单。
 
 ## 为什么需要它
 
-不懂代码、也不熟悉目标应用领域时，直接让 AI 开发常陷入两种困境：直接开工容易做出“一用就翻车”的空壳；先问“我该懂什么”又会被灌输一堆前后端、数据库和安装命令。
+不懂技术时直接让 AI 开发，常常掉进两个坑：直接开工，做出“一用就翻车”的空壳；先问“我该懂什么”，又被灌一堆前后端、数据库和安装命令。
 
 | 维度 | 直接让 AI 开工 | 先用 `vibe-concept-teaching` |
 | --- | --- | --- |
@@ -40,6 +43,14 @@ flowchart LR
     E --> F["阶段 3（独立落盘）：生成纯净 AI开发沟通单.md"]
     B -- "开发到一半翻车" --> G["轻量救火：只讲 1-3 个相关概念 + 现象/例子/期望反馈话术"]
 ```
+
+三个阶段分工明确：
+
+1. **阶段 1 · 场景摸底**——想法还模糊时，先提 2–4 个带选项的摸底问题，问清给谁用、解决什么痛点、原料长什么样、最怕什么翻车。
+2. **阶段 2 · 对话内速成拍板**——点破隐形核心，画出核心主流程，精讲 4–6 个概念，每个概念配 1 道产品选择题；回复 `1B 2A 3A`，或一句“全按推荐”即可拍板。
+3. **阶段 3 · 独立落盘**——只把拍板后的有效约束写进沟通单，不混入对话里的长篇科普和未选中选项。
+
+开发到一半翻车了也有轻量救火：只补 1–3 个相关概念，再给一句“现象 + 例子 + 期望”的反馈话术。
 
 <details>
 <summary><strong>查看最终交付物结构预览（<code>AI开发沟通单-&lt;应用主题&gt;.md</code>）</strong></summary>
@@ -126,3 +137,7 @@ vibe-concept-teaching/
 └── evals/
     └── evals.json                                  # 5 场景自然口语评估集
 ```
+
+## 许可证
+
+MIT
